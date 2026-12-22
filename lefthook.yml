@@ -1,9 +1,9 @@
 pre-commit:
   piped: true
   jobs:
-    - name: biome-format
-      run: bunx @biomejs/biome format --write --no-errors-on-unmatched --files-ignore-unknown=true --colors=off {staged_files}
-      stage_fixed: true
+    - name: typecheck
+      run: bun run typecheck
 
-    - name: biome-check
-      run: bunx @biomejs/biome check --no-errors-on-unmatched --files-ignore-unknown=true --colors=off {staged_files}
+    - name: biome
+      run: bun run check:fix --no-errors-on-unmatched --files-ignore-unknown=true {staged_files}
+      stage_fixed: true
