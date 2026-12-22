@@ -10,9 +10,7 @@ export interface GuildConfig {
 export type GuildConfigMap = Record<string, GuildConfig>;
 
 export type GuildConfigStatus =
-	| 'FILE_MISSING'
-	| 'GUILD_NOT_CONFIGURED'
-	| 'CONFIGURED';
+	'FILE_MISSING' | 'GUILD_NOT_CONFIGURED' | 'CONFIGURED';
 
 const guildConfigPath = path.resolve(process.cwd(), 'guildConfig.json');
 
