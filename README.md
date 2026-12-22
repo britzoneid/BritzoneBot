@@ -288,10 +288,10 @@ The `/breakout timer` command provides automated schedule tracking and auto-reca
 
 Contributions are welcome! Please open an issue or submit a pull request for any changes or improvements.
 
-The Lefthook pre-commit hook typechecks the project, then runs `check:fix` on
-staged files: it formats them, applies safe lint fixes and import organization,
-and re-stages the result. Remaining errors block the commit. To run the same fixes
-yourself, use `bun run check:fix <file>`.
+The Lefthook pre-commit hook typechecks the project, then formats staged files,
+sorts their imports, and re-stages the result. A read-only check follows, and
+remaining errors block the commit. The hook does not apply lint fixes; to apply
+safe ones yourself, use `bun run check:fix <file>`.
 
 ## 📜 License
 
